@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "tailwindcss";
+
+/* Couleur personnalisée */
+.bg-light-gray {
+  background-color: #D6D6D6;
+}
+
+/* tes utilitaires personnalisés */
+.containered { @apply max-w-7xl mx-auto px-6; }
+.section { @apply py-16 md:py-20; }
+.card { @apply rounded-2xl border border-gray-200 p-6 shadow-sm; }
